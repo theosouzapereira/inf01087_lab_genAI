@@ -3,9 +3,9 @@
 - versão gratuita ou paga: gratuita
 - O link para sua conversa. Para isso, use a ferramenta de compartilhar do seu assistente. [https://chatgpt.com/uc/6b0ebe76-96fc-83ea-9389-70d16328b94d](https://chatgpt.com/share/6b0ec33a-bfb8-83e8-8848-19291f643938)
 
-as respostas ficaram diferente mais na forma de escrita, o prompt mais generico teve exemplo, objetivo e a forma de funcionamento, ja o mais especifico foi apenas texto explicando a minha pergutna.
+2.3: as respostas ficaram diferente mais na forma de escrita, o prompt mais generico teve exemplo, objetivo e a forma de funcionamento, ja o mais especifico foi apenas texto explicando a minha pergunta.
 
-prompt utilizado: faça o codigo de uma calculadora
+3: prompt utilizado: faça o codigo de uma calculadora
 
 resultado:
 ```html
