@@ -8,6 +8,7 @@ as respostas ficaram diferente mais na forma de escrita, o prompt mais generico 
 prompt utilizado: faça o codigo de uma calculadora
 
 resultado:
+```html
 <!--
 <!DOCTYPE html>
 <html lang="pt-br">
